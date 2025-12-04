@@ -1,0 +1,4 @@
+/* assets/ui-overrides.css */
+.container { max-width: 1100px; }
+.card-image { border-radius: 0.5rem; overflow: hidden; }
+.product-title { font-weight: 700; }
